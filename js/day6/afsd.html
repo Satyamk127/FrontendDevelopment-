@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assessment-8</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: rgb(16, 33, 70);
+      font-family: Arial, sans-serif;
+    }
+
+    section {
+      color: white;
+      width: 500px;
+      height: 450px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: rgb(10, 10, 61);
+      padding: 20px 80px;
+      box-shadow: 0px 0px 80px rgba(133, 116, 234, 0.4);
+      border-radius: 15px;
+    }
+
+    section input::placeholder {
+      color: white;
+      font-size: 20px;
+    }
+
+    #a h1 {
+      margin: 0 20px;
+      text-align: center;
+    }
+
+    #a input {
+      display: block;
+      margin: 60px 0;
+      background-color: transparent;
+      font-size: 20px;
+      border: none;
+      border-bottom: 1px solid white;
+      width: 100%;
+      padding: 20px 5px;
+      color: white;
+    }
+
+    /* Button style */
+    #a button {
+      position: relative;
+      padding: 10px 25px;
+      margin-top: 10px;
+      background-color: transparent;
+      color: white;
+      font-size: 20px;
+      border: 2px solid white;
+      border-radius: 35px;
+      cursor: pointer;
+      overflow: hidden;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    /* Arrow hidden by default */
+    #a button::after {
+      content: "→";
+      position: absolute;
+      right: -25px;
+      opacity: 0;
+      transition: right 0.3s ease, opacity 0.3s ease;
+    }
+
+    /* On hover, arrow slides in */
+    #a button:hover::after {
+      right: 15px;
+      opacity: 1;
+    }
+
+    #a button:hover {
+      background: white;
+      color: rgb(10, 10, 61);
+    }
+  </style>
+</head>
+
+<body>
+  <section id="a">
+    <form onsubmit="f1(event)">
+      <h1>Login Page With Some Animation</h1>
+
+      <input type="text" id="name" placeholder="Username">
+      <input type="password" id="pass" placeholder="Password">
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <script>
+    function f1(event) {
+      event.preventDefault(); // form ko reload hone se roke
+
+      var a = document.getElementById('name').value;
+      var b = document.getElementById('pass').value;
+
+      if (a === "Satyam" && b === "123") {
+        alert("✅ Successful login");
+      } else {
+        alert("❌ Invalid username or password");
+      }
+    }
+  </script>
+</body>
+
+</html>

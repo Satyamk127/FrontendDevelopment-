@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assessment-9</title>
+  <style>
+    body {
+      margin: 0px;
+      background-color: rgb(16, 33, 70);
+    }
+
+    section {
+      text-align: center;
+      color: white;
+      width: 500px;
+      height: 450px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: rgb(10, 10, 61);
+      padding: 20px 80px;
+      box-shadow: 0px 0px 80px rgba(133, 116, 234, 0.4);
+      border-radius: 15px;
+    }
+  </style>
+</head>
+
+<body>
+  <section id="a">
+    <h1>
+      <span id="hr">11</span>:<span id="min">55</span>
+      <span id="chang">AM</span>
+      <span id="sec">35</span>
+    </h1>
+    <p><span id="mon">Aug</span>, <span id="day">Monday</span> <span id="date">15</span></p>
+  </section>
+
+  <script>
+    var hr = document.getElementById("hr");
+    var min = document.getElementById("min");
+    var chang = document.getElementById("chang"); // fixed id
+    var sec = document.getElementById("sec");
+    var mon = document.getElementById("mon");
+    var day = document.getElementById("day");
+    var date = document.getElementById("date");
+     clock();
+    setInterval(clock, 1000);
+
+    function clock() {
+      var d = new Date();
+      var h = d.getHours();
+      var m = d.getMinutes();
+      var s = d.getSeconds();
+
+      var months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
+                    "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+      var days = ["Sunday", "Monday", "Tuesday", "Wednesday",
+                  "Thursday", "Friday", "Saturday"];
+
+      var monthName = months[d.getMonth()];
+      var dayName = days[d.getDay()];
+      var todayDate = d.getDate();
+
+      var a = "AM";
+      if (h >= 12) {
+        if (h > 12) h -= 12;
+        a = "PM";
+      }
+
+      hr.innerHTML = (h < 10 ? "0" + h : h);
+      min.innerHTML = (m < 10 ? "0" + m : m);
+      sec.innerHTML = (s < 10 ? "0" + s : s);
+      chang.innerHTML = a;
+      mon.innerHTML = monthName;
+      day.innerHTML = dayName;
+      date.innerHTML = todayDate;
+    }
+
+   
+  </script>
+</body>
+
+</html>

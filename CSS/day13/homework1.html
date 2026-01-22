@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+     <title>CSS Assignment 2</title>
+     <meta name="author" content="Rahul Chauhan" />
+     <style>
+          body{
+               margin: 0;
+          }
+          header{
+               background-image: linear-gradient(rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.5)) ,url("https://images.pexels.com/photos/28896280/pexels-photo-28896280/free-photo-of-scenic-view-of-croatian-landscape-with-mountains.jpeg?auto=compress&cs=tinysrgb&w=1200&lazy=load");
+               background-size: cover;
+               background-position: center;
+               padding: 50px;
+               text-align: center;
+               color: white;
+          }
+          header>button{
+               padding: 10px 20px;
+               font-size: 20px;
+               background-color: rgb(4, 131, 153);
+               border-radius: 15px;
+               color: white;
+               cursor: pointer;
+               border: none;
+               margin-bottom: 20px;
+          }
+          header>button:hover{
+               background-color: rgb(2, 85, 100);
+          }
+          header>hr{
+               background-color: red;
+               height: 2px;
+               border: none;
+          }
+          section{
+               padding: 20px;
+          }
+          section p{
+               text-indent: 100px;
+               word-spacing: 15px;
+               padding-left: 50px;
+          }
+          section>iframe{
+               width: 400px;
+               height: 250px;
+               border: 10px groove rgb(0, 93, 130);
+          }
+          footer{
+               background-color: rgb(155, 155, 155);
+               padding: 50px;
+          }
+          footer>img{
+               height: 150px;
+               margin: 0 10px 10px 0;
+          }
+          /* footer span{ */
+          footer>h2>span{  
+               border-bottom: 8px solid rgb(7, 122, 205);
+          }
+     </style>
+</head>
+
+<body>
+     <!-- (header>(h1>lorem10)+button+hr+(p>lorem10))+(section>(p>lorem30)+iframe+(p>lorem20)+(p>lorem30))+footer>(h2>lorem2)+img*4 -->
+     <header>
+          <h1>Lorem ipsum dolor, sit amet consectetur. <br> Tempora, eligendi.</h1>
+          <button>Click Me</button>
+          <hr>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse, adipisci?</p>
+     </header>
+     <section>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit explicabo nobis eveniet distinctio
+               molestiae deserunt ipsa repellat inventore id voluptates, quidem placeat ab dignissimos. Soluta ad
+               molestias consequuntur possimus provident.</p>
+          <iframe src="https://www.youtube.com/embed/aaj1WDHizX0?si=9DyUDCOs-sGe8ouA"
+               title="YouTube video player" frameborder="0"
+               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+               referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, modi. Consectetur dicta error tenetur
+               architecto sint. Sit ullam quis laudantium.</p>
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolor ipsa excepturi error tempora repellat sint
+               cum architecto facere, cumque hic, ab eos temporibus inventore itaque aliquid atque? Sit, omnis facilis!
+          </p>
+     </section>
+     <footer>
+          <h2><span>The</span> Crew.</h2>
+          <img src="https://cdn.pixabay.com/photo/2025/01/16/00/03/frog-9335937_1280.jpg" alt="">
+          <img src="https://cdn.pixabay.com/photo/2025/01/16/00/03/frog-9335937_1280.jpg" alt="">
+          <img src="https://cdn.pixabay.com/photo/2025/01/16/00/03/frog-9335937_1280.jpg" alt="">
+          <img src="https://cdn.pixabay.com/photo/2025/01/16/00/03/frog-9335937_1280.jpg" alt="">
+     </footer>
+</body>
+
+</html>

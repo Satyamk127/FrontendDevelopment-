@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assement-20</title>
+    <style>
+        body {
+            margin: 0;
+        }
+
+        header {
+
+            background-color: black;
+            text-align: center;
+        }
+
+        header nav div a {
+            text-decoration: none;
+            display: inline;
+            /* margin-left: 20px; */
+            color: white;
+            padding: 7px 15px;
+        }
+
+        header nav div a:hover {
+            background-color: darkblue;
+            border-radius: 8px;
+        }
+
+
+
+        header nav {
+            height: 40px;
+            padding: 30px 40px
+        }
+
+        header nav div img {
+            height: 40px;
+            padding: 5px 8px;
+            border-radius: 50%;
+        }
+
+        .left {
+            float: left;
+        }
+
+        .right {
+            float: right;
+        }
+
+        #content-1 {
+            padding: 100px 20px;
+            display: flex;
+            justify-content: space-between;
+
+        }
+
+        #a {
+            width: 300px;
+            height: 200px;
+            /* background-color: aqua; */
+            padding: 20px;
+            text-align: left;
+            /* margin-top: 5px; */
+
+
+        }
+
+        #a p,
+        h1 {
+            color: white;
+        }
+
+        #a hr {
+            width: 50px;
+
+            border: 3px solid salmon;
+
+            margin-left: 0px;
+            margin-top: -20px;
+
+        }
+
+        #b {
+            width: 200px;
+            height: 200px;
+            background-color: rgb(66, 77, 88);
+            border-radius: 50%;
+            margin-top: 35px;
+            margin-right: 60px;
+        }
+
+        #c h1,
+        p {
+            color: white;
+
+        }
+
+        #c {
+            width: 300px;
+            height: 250px;
+            /* background-color: aqua; */
+            text-align: left;
+            padding: 10px 10px;
+            margin-top: 30px;
+        }
+
+        .ab {
+            color: sandybrown;
+        }
+
+        #a button {
+            padding: 8px 15px;
+            border-radius: 15px;
+            border: 2px solid salmon;
+            background-color: rgba(30, 28, 28, 0.89);
+            color: brown;
+
+        }
+
+        #content-2 {
+            background-color: rgb(35, 36, 36);
+            /* margin-top: -17px; */
+            text-align: center;
+            padding: 20px 250px;
+        }
+
+        .con-2 {
+            display: flex;
+            justify-content: space-between;
+            padding: 45px;
+        }
+
+        .b {
+            background-color: rgba(0, 0, 0, 0.208);
+            width: 150px;
+            height: 150px;
+            padding: 20px 15px;
+        }
+
+        .b img {
+            height: 50px;
+        }
+
+        #content-2 button {
+            padding: 8px 15px;
+            border-radius: 15px;
+            border: 2px solid salmon;
+            background-color: rgba(30, 28, 28, 0.89);
+            color: brown;
+            margin-bottom: 20px;
+        }
+
+        #content-3 {
+            padding: 20px 250px;
+            background-color: black;
+            text-align: center;
+        }
+
+        .sec-3 {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 190px;
+        }
+
+        #content-3 hr {
+            border: 2px solid yellow;
+            margin: 10px 400px;
+
+        }
+
+
+        .sec-3 img {
+            height: 200px;
+
+        }
+
+        #content-4 {
+            background-color: rgb(45, 46, 46);
+            padding: 20px 200px;
+            text-align: center;
+        }
+
+        .con-4 {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 150px;
+        }
+
+        .con-4 div button {
+            padding: 8px 15px;
+            border-radius: 15px;
+            border: 2px solid salmon;
+            background-color: rgba(30, 28, 28, 0.89);
+            color: brown;
+            margin-bottom: 20px;
+
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px 20px;
+            background-color: black;
+        }
+
+        .sec-5 div img {
+            height: 30px;
+            padding-top: 10px;
+            margin-left: -20px;            
+        }
+        .sec-5 .inline{
+            display: flex;
+           justify-content: center;
+           padding: 0px 8px;
+           margin: 15px 560px;
+          border-radius: 30px;
+           background-color: rgb(82, 83, 83);
+           
+        }
+        .inline p{
+            padding-left: 20px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div>
+                <img class="left"
+                    src="https://media.istockphoto.com/id/1003830520/vector/defects.jpg?s=612x612&w=0&k=20&c=pq_WGzJTAyP6C1o7DNWJLB1SxlSqy-O9GGXnxqBsOT0="
+                    alt="">
+            </div>
+            <div>
+
+                <a class="right" href="">HOME</a>
+                <a class="right" href="">ABOUT</a>
+                <a class="right" href="">SERVICES</a>
+                <a class="right" href="">RESUME</a>
+                <a class="right" href="">PROTFLOLLO</a>
+
+
+            </div>
+        </nav>
+        <section id="content-1">
+            <div id="a">
+                <h1>Satyam <br> keshari <span class="ab">.</span></h1>
+                <hr>
+                <p>Lorem / ipsum <br> dolor /. askljdf </p>
+                <button>content me</button>
+            </div>
+            <div id="b">
+                <img src="./s.png" alt="">
+            </div>
+            <div id="c">
+                <p class="ab">Lorem, ipsum.</p>
+                <h1>Lorem ipsum dolor sit amet consectetur .</h1>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Earum atque, inventore cumque deleniti
+                    nobis
+                    totam rerum delectus minima vel est unde neque officia. Reprehenderit iste at facere culpa id a
+                    reiciendis possimus eaque, rerum accusantium qui dolorem modi labore itaque!</p>
+            </div>
+
+
+        </section>
+
+    </header>
+    <section id="content-2">
+        <div>
+            <p class="ab">Lorem, ipsum.</p>
+            <h1>Lorem ipsum dolor sit amet.</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Provident adipisicing elit. Provident <br>
+                numquam eveniet eabr voluptatum numquam eveniet ea voluptatum
+                dignissimos <br>doloribus odio quasi aut, nobis explicabo!</p>
+
+        </div>
+        <section class="con-2">
+            <div class="b">
+                <img src="https://images.icon-icons.com/508/PNG/96/design_graphic_tablet_icon-icons.com_49923.png"
+                    alt="">
+                <p>Graphic <br> Designing</p>
+            </div>
+            <div class="b">
+                <img src="https://images.icon-icons.com/3857/PNG/96/ux_ui_icon_238262.png" alt="">
+                <p> UI / UX <br>
+                    Designing</p>
+            </div>
+            <div class="b">
+                <img src="https://images.icon-icons.com/430/PNG/96/web40_42524.png" alt="">
+                <p>Web <br> Development</p>
+            </div>
+            <div class="b">
+                <img src="https://images.icon-icons.com/4090/PNG/96/application_editing_designer_ui_edit_tool_handles_alignment_show_icon_259607.png"
+                    alt="">
+                <p>video <br> Editing</p>
+            </div>
+        </section>
+        <button>BUY SERVICES</button>
+
+    </section>
+
+    <section id="content-3">
+        <div>
+            <p class="ab">Lorem, ipsum.</p>
+            <h1>Lorem ipsum dolor sit amet consectetur .</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Earum atque, inventore cumque deleniti
+                nobis
+                totam rerum delectus minima vel est unde neque officia. Reprehenderit iste at facere culpa id a
+                reiciendis possimus eaque, rerum accusantium qui dolorem modi labore itaque!</p>
+        </div>
+        <hr>
+        <section id="sec-3">
+            <div class="sec-3">
+                <img src="https://media.istockphoto.com/id/691645014/vector/graphic-design-with-elements-vector.jpg?s=612x612&w=0&k=20&c=qvxPCNmVriELYRy_keS_ZP-7A-EHCpOVRmOR_5GLvO0="
+                    alt="">
+                <img src="https://media.istockphoto.com/id/480109883/vector/web-design-concept.jpg?s=612x612&w=0&k=20&c=IT2kpqrNr-wyQFwTMgnDXLQ25RkYsJQfJVQFWL3dk-g="
+                    alt="">
+                <img src="https://media.istockphoto.com/id/523014975/vector/program-for-design-and-architecture.jpg?s=612x612&w=0&k=20&c=IrQd9t8sT1HlORLVrKkTdF8gjqEYaiEp_LKj6SnYLWk="
+                    alt="">
+            </div>
+            <div class="sec-3">
+                <img src="https://media.istockphoto.com/id/501774783/vector/web-design.jpg?s=612x612&w=0&k=20&c=MnGLE0MoKqEX-rwt4M4lF-FkkhLkABg2md0UkPtgHEU="
+                    alt="">
+                <img src="https://media.istockphoto.com/id/524478283/vector/web-and-graphic-design-tools-tablet-painting-objects-vector-concept.jpg?s=612x612&w=0&k=20&c=jRo0Qmk_FZH1gzq4wIENgOCvHb9pj1h7zYhyRzXLL5g="
+                    alt="">
+                <img src="https://media.istockphoto.com/id/468542120/vector/flat-design-mans-workspace-items-eps-10-vector.jpg?s=612x612&w=0&k=20&c=FiJ7dhltT92cfX-JBR-BALlQkSrqFZ_61Yy3sSz3TVo="
+                    alt="">
+            </div>
+        </section>
+        <hr>
+    </section>
+    <section id="content-4">
+        <div>
+            <p class="ab">Lorem, ipsum.</p>
+            <h1>Lorem ipsum dolor sit amet consectetur .</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Earum atque, inventore cumque deleniti
+                nobis <br>
+                totam rerum delectus minima vel est unde neque officia. Reprehenderit iste at facere culpa id a <br>
+                reiciendis possimus eaque, rerum accusantium qui dolorem modi labore itaque!</p>
+        </div>
+        <section class="con-4">
+            <div>
+                <h1 class="ab">FIVERR</h1>
+                <button>CHAK ME</button>
+            </div>
+            <div>
+                <h1 class="ab">FIVERR</h1>
+                <button>CHAK ME</button>
+            </div>
+            <div>
+                <h1 class="ab">FIVERR</h1>
+                <button>CHAK ME</button>
+            </div>
+        </section>
+
+    </section>
+    <footer>
+        <div>
+            <p class="ab">Lorem, ipsum.</p>
+            <h1>HOW TO CONTENST US .</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Earum atque, inventore cumque deleniti
+                nobis <br>
+                totam rerum delectus minima vel est unde neque officia. Reprehenderit iste at facere culpa id a <br>
+                reiciendis possimus eaque, rerum accusantium qui dolorem modi labore itaque!</p>
+        </div>
+        <section class="sec-5">
+            <div class="inline">
+                <img src="https://images.icon-icons.com/272/PNG/96/Phone_30029.png" alt="">
+                <p>+919838197180 , +919264929875</p></img>
+            </div>
+            <div class="inline">
+                <img src="https://images.icon-icons.com/70/PNG/96/email_14161.png" alt="">
+            <p>satyamkumarkeshari358@gmail.com</p></img>
+            </div>
+            <div class="inline">
+                <img src="https://images.icon-icons.com/901/PNG/96/facebook_icon-icons.com_69263.png" alt="">
+                    <P>www.facebook.com/profile.php?i44</P></img>
+            </div>
+            <div class="inline">
+                <img src="https://images.icon-icons.com/2657/PNG/96/instagram_icon_161086.png" alt="">
+                <P>www.instagram.com/profile.php?45</P>
+                    </img>
+            </div>
+            <div class="inline">
+                <img src="https://images.icon-icons.com/3685/PNG/96/telegram_logo_icon_229299.png" alt="">
+                    <p>www.t.me.com/profile.php?id=123</p></img>
+            </div>
+        </section>
+
+    </footer>
+
+</body>
+
+</html>

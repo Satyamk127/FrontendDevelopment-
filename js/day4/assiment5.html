@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JS ex</title>
+    </head>
+    <body>
+        <h1>Number Table</h1>
+        <hr/>
+        <input type="number" id="num" placeholder="Enter a number"/>
+        <br/><br/>
+        <button onclick="f()">Print Table</button>
+        <p id='para'></p>
+    </body>
+    <script>
+        function f(){
+            var n=parseInt(document.getElementById("num").value);
+            var p=document.getElementById("para");
+            p.innerHTML="";
+            for(var x=1;x<=10;x++){
+                p.innerHTML += n+"*"+x+"= "+n*x+"<br/>";
+            }
+        }
+    </script>
+</html>

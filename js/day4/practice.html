@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find the Greter number</title>
+    <style>
+        section{
+            background-color: gray;
+            text-align: center;
+            position: absolute;
+            transform: translate(-50%,-50%);
+            top: 50%;
+            left: 50%;
+            width: 400px;
+            height: 250px;
+            border-radius: 15px;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <h1>Find the factorial</h1>
+        <input type="number" id="num1" placeholder="Enter first number">
+
+        <br><br>
+        <button onclick="findGreater()">Find </button>
+        <p id="para"></p>
+    </section>
+</body>
+<script>
+    function factorial(n){
+        if(n===0 || n===1){
+            return 1;
+        }
+        else{
+            return n*factorial(n-1);
+        }
+    }
+    function findGreater(){
+        var num1 = parseFloat(document.getElementById("num1").value);
+         var num = factorial(num1);
+            document.getElementById("para").innerHTML="The factorial is: " + (num);
+         }
+     
+    
+</script>
+</html>

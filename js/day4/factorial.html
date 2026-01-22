@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section>
+        <h1>Find the factorial</h1>
+        <input type="number" id="num1" placeholder="Enter first number">
+        <p id="para"></p>
+        <button onclick="find()">find fact</button>
+    </section>
+</body>
+<script>
+    function find(){
+    var n = parseInt(document.getElementById("num1").value);
+    if(n<=0){
+        document.getElementById("para").innerHTML="Factorial is not defined for negative numbers";
+    // }else if(n===0 ){
+    //     document.getElementById("para").innerHTML="The factorial of 0 is 1";
+
+    } else {
+        var fact = 1;
+        var add = "";
+        for(var i = 1; i <= n; i++){
+            fact *= i;
+            add += (i === 1 ? i : "*" + i) + " = " + fact + "<br>";
+        }
+        document.getElementById(".para").innerHTML = add;
+    }
+        
+    }
+
+    
+
+
+</script>
+</html>

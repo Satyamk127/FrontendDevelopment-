@@ -1,0 +1,126 @@
+<html>
+
+<head>
+    <title>JS ex</title>
+    <style>
+        body {
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        div {
+            height: 300px;
+            padding: 60px;
+            padding-right: 60px;
+            /* background-color: antiquewhite; */
+            background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url("bg.avif.jpg");
+            background-size: cover;
+            background-position: bottom;
+        }
+
+        #car {
+            float: left;
+            height: 100px;
+            margin-top: 130px;
+            position: relative;
+            z-index: 1;
+        }
+
+        #tree {
+            float: right;
+            height: 150px;
+            margin-top: 120px;
+            position: relative;
+            z-index: 2;
+            transition: 1s;
+        }
+
+        button {
+            margin: 20px 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Car Move Project:</h1>
+    <div>
+        <img id="car" src="car.png" alt="">
+        <img id="tree" src="tree.png" alt="">
+    </div>
+    <button onclick="f1()">Forward</button>
+    <button onclick="f2()">Backward</button>
+    <button onclick="f3()">Stop</button>
+    <button onclick="f4()">Reset</button>
+    <button onclick="f5()">Play Music</button>
+    <button onclick="f6()">Pause Music</button>
+    <button onclick="f7()">Change</button>
+</body>
+<script>
+    var car = document.getElementById("car");
+    var tree = document.getElementById("tree");
+
+    var a = new Audio("Geet Banuga - Kaka.mp3");
+    
+    var x=0;
+    var y=0;
+    var i;
+    function f1() {
+        clearInterval(i);
+        car.style.transform="rotateY(0deg)";
+        i=setInterval(() => {
+            if(y==50 && x>=window.innerWidth-250){
+                clearInterval(i);
+                tree.style.transform="rotate(45deg) translate(40px,-40px)";
+                car.src="car2.png";
+                var audio=new Audio("Car Accident.mp3");
+                audio.play();
+            }
+            if(x>window.innerWidth){
+                x=-50;
+            }
+            x+=1;
+            car.style.left= x+"px";
+        }, 1);
+    }
+    function f2() {
+        clearInterval(i);
+        tree.style.transform="rotate(0deg) translate(0px,0px)";
+        car.src="car.png";
+        car.style.transform="rotateY(180deg)";
+        i=setInterval(() => {
+            if(x==0){
+                clearInterval(i);
+                car.style.transform="rotateY(0deg)";
+                y=0;
+                car.style.top=y+"px";
+            }
+            x-=1;
+            car.style.left= x+"px";
+        }, 1);
+    }
+    function f3() {
+        clearInterval(i);
+    }
+    function f4() {
+        clearInterval(i);
+        x=0;
+        y=0;
+        car.style.left= x+"px";
+        car.style.top=y+"px";
+        car.style.transform="rotateY(0deg)";
+        car.src="car.png";
+        tree.style.transform="rotate(0deg) translate(0px,0px)";
+    }
+    function f5() {
+        a.play();
+    }
+    function f6() {
+        a.pause();
+    }
+    function f7(){
+        y=50;
+        car.style.top=y+"px";
+    }
+</script>
+
+</html>

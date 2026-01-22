@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JQ Ex</title>
+    </head>
+    <body>
+        <h1>Welcome to my Page.</h1>
+        <hr/>
+        <button onclick="f()">Click-JS</button>
+        <button id="b">Click-JQ</button>
+        <div id="d">
+            <h2>Hello INCAPP</h2>
+            <p>This is Rahul Chauhan.</p>
+        </div>
+        <div>
+            <h3>Hello INDIA</h3>
+            <p>I Love my INDIA.</p>
+        </div>
+    </body>
+    <!-- JQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+        $("#b").click(()=>{
+            $("#d").fadeToggle(0);
+        });
+    </script>
+
+    <!-- Javascript -->
+    <script>
+        var flag=true;
+        function f(){
+            if(flag){
+                var d=document.getElementById("d");
+                d.style.display="none";
+                flag=false;
+            }else{
+                var d=document.getElementById("d");
+                d.style.display="block";
+                flag=true;
+            }
+        }
+    </script>
+</html>

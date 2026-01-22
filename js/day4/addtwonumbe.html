@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         section{
+            background-color: gray;
+            text-align: center;
+            position: absolute;
+            transform: translate(-50%,-50%);
+            top: 50%;
+            left: 50%;
+            width: 400px;
+            height: 250px;
+            border-radius: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <h1>Add two number element</h1>
+        <input type="number" id="num1" placeholder="Enter first number">
+        <input type="number" id="num2" placeholder="Enter second number">
+        <br><br>
+        <button onclick="add()">Add</button>
+        <p id="para"></p>
+    </section>
+
+</body>
+<script>
+    function add() {
+        var num1 = parseInt(document.getElementById("num1").value);
+        var num2 = parseInt(document.getElementById("num2").value);
+        if (num1 === num2) {
+            document.getElementById("para").innerHTML = "the sum is:" + num1
+        }
+        else {
+            var sum = 0;
+            for (var i = num1 + 1; i < num2; i++) {
+                sum +=  i;
+
+
+            }
+
+            document.getElementById("para").innerHTML = "the sum is:" + sum;
+        }
+    }
+</script>
+
+</html>

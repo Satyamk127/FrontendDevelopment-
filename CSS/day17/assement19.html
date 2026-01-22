@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assement-19</title>
+    <style>
+        body {
+            margin: 0;
+        }
+
+        header {
+            background-image: linear-gradient(rgba(27, 37, 45, 0.205), rgba(36, 41, 43, 0.342)), url("https://cdn.pixabay.com/photo/2015/10/20/18/57/furniture-998265_1280.jpg");
+            background-position: center;
+            background-size: cover;
+            padding: 10px;
+        }
+
+        header nav div a {
+            text-decoration: none;
+            display: inline;
+            /* margin-left: 20px; */
+            color: white;
+            padding: 7px 15px;
+        }
+
+        header nav div a:hover {
+            background-color: darkblue;
+            border-radius: 8px;
+        }
+
+        header nav div button {
+            /* margin: 0px 20px; */
+            color: white;
+            padding: 7px 15px;
+            background-color: darkgreen;
+            border-radius: 8px;
+        }
+
+        header nav {
+            height: 40px;
+        }
+
+        header nav div img {
+            height: 40px;
+            padding: 5px 8px;
+            border-radius: 50%;
+        }
+
+        .left {
+            float: left;
+        }
+
+        .right {
+            float: right;
+        }
+
+        /* header #center {
+            position: relative;
+            left: 45%;
+        } */
+        .cir {
+            padding: 100px 20px;
+            margin-left: 50%;
+        }
+
+        .cir img {
+            height: 100px;
+            width: 100px;
+            border-radius: 80%;
+
+        }
+
+        #left-1 {
+            margin-left: -40px;
+        }
+
+        section {
+            background-color: rgb(34, 36, 68);
+        }
+
+        #content-1 {
+            padding: 40px 250px;
+            text-align: left;
+            display: flex;
+            justify-content: space-between;
+
+        }
+
+        .img {
+            width: 300px;
+            height: 435px;
+            background-color: rgb(1, 19, 11);
+        }
+
+        .img img {
+            width: 100%;
+            filter: brightness(1.5);
+        }
+
+        #content-1 button {
+            padding: 10px 30px;
+            background-color: orangered;
+            border-radius: 8px;
+            margin-top: 15px;
+            color: white;
+        }
+
+        .con-2 {
+            width: 600px;
+        }
+
+        .con-2 p,
+        h1 {
+            color: white;
+        }
+
+        .about {
+            display: flex;
+            justify-content: space-between;
+            border: 2px solid wheat;
+            padding: 15px;
+        }
+
+        #key {
+
+            font-size: 20px;
+            color: red;
+        }
+
+        #content-2 {
+            padding: 40px 80px;
+            background-color: rgb(10, 62, 126);
+        }
+        .con-3{
+            display: flex;
+            justify-content: space-between;
+        }
+        .con-3 div{
+            margin-top: 20px;
+            width: 300px;
+            border: 2px solid rgb(227, 97, 53);
+            padding: 20px 20px;
+        }
+        .con-3 div p, h3{
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div>
+                <img class="left"
+                    src="https://media.istockphoto.com/id/1003830520/vector/defects.jpg?s=612x612&w=0&k=20&c=pq_WGzJTAyP6C1o7DNWJLB1SxlSqy-O9GGXnxqBsOT0="
+                    alt="">
+            </div>
+            <div>
+                <button class="right">Contact Me</button>
+                <a class="right" href="">HOME</a>
+                <a class="right" href="">ABOUT</a>
+                <a class="right" href="">SERVICES</a>
+                <a class="right" href="">RESUME</a>
+                <a class="right" href="">PROTFLOLLO</a>
+                <a class="right" href="">CONTACT</a>
+                <a class="right" href="">BLOG</a>
+
+            </div>
+        </nav>
+        <div id="center">
+            <div class="cir">
+                <img src="./saty.jpg" alt="">
+
+                <div id="left-1">
+                    <h1>Satyam Keshari</h1>
+                    <p>A Creative Freelacer & full stack Developer</p>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section>
+        <div id="content-1">
+            <div class="img">
+                <img src="./s.png" alt="">
+            </div>
+            <div class="con-2">
+                <p id="key">Discover</p>
+                <h1>About Me</h1>
+                <hr>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, cum officia cupiditate dolorem
+                    eaque a similique veritatis delectus iste expedita. Cumque soluta enim accusantium corporis
+                    voluptatum pariatur ipsam earum exercitationem!</p>
+                <div class="about">
+                    <div>
+                        <p>Name: Satyam</p>
+                        <p>Phone : 9264929875</p>
+                        <p>Experience & years</p>
+                        <p>Lorem, ipsum.</p>
+                    </div>
+                    <div>
+                        <p>Age 20</p>
+                        <p>address Mirzapur</p>
+                        <p> Lorem ipsum dolor </p>
+                        <p>Lorem, ipsum dolor.</p>
+                    </div>
+
+                </div>
+                <button>Content by</button>
+            </div>
+        </div>
+    </section>
+    <section id="content-2">
+        <div>
+            <p id="key">When I Do</p>
+            <h1>My Services</h1>
+            <hr>
+        </div>
+        <div class="con-3">
+            <div>
+                <img src="https://images.icon-icons.com/3179/PNG/96/creative_design_brain_light_lightbulb_idea_brainstorm_icon_193960.png" alt="">
+                <h3>Creative Design</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus nulla sed tempore, porro rem
+                    repellendus totam.</p>
+            </div>
+            <div>
+                <img src="https://images.icon-icons.com/4216/PNG/96/marketing_branding_digital_management_business_icon_263072.png" alt="">
+                <h3>Branding</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus praesentium alias eos tenetur
+                    asperiores earum perspiciatis?</p>
+            </div>
+            <div>
+                <img src="https://images.icon-icons.com/3523/PNG/96/user_interface_ui_house_home_icon_221228.png" alt="">
+                <h3>User interface</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptatum aperiam? Beatae tenetur
+                    labore totam dicta.</p>
+            </div>
+        </div>
+    </section>
+    <!-- (section>((div>(p+h1 +hr))+div*3>(img+h3+P))) -->
+
+
+
+</body>
+
+</html>

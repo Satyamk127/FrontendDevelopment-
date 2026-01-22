@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assement- 8</title>
+    <style>
+        body {
+            margin: 0px;
+            background-color: rgb(16, 33, 70);
+        }
+
+        section {
+            color: white;
+            width: 500px;
+            height: 450px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: rgb(10, 10, 61);
+            padding: 20px 80px;
+            /* box-shadow:  4px 4px 4px 4px black; */
+            /* box-shadow: offset-x offset-y blur-radius spread-radius color; */
+            box-shadow: 0px 0px 80px rgba(133, 116, 234, 0.4);
+            border-radius: 15px;
+        }
+
+        section input::placeholder {
+            /* border: none; */
+            padding: 0px;
+            color: white;
+            font-size: 20px;
+            
+        }
+
+        #a h1 {
+            /* background-color: rgba(135, 135, 144, 0.178); */
+            /* box-shadow: 0px 0px 80px rgba(124, 114, 179, 0.998); */
+            margin: 0px 20px;
+            text-align: center;
+        }
+
+        #a input {
+            display: block;
+            margin: 60px 0px;
+            background-color: transparent;
+            font-size: 20px;
+            border: none;
+            border-bottom: 1px solid white;
+            width: 100%;
+            padding: 20px 5px;
+            color: white;
+
+
+        }
+
+        #a button {
+            padding: 10px 20px;
+            margin-top: 5px;
+            background-color: transparent;
+            color: white;
+            font-size: 20px;
+            border-radius: 35px;
+            cursor: pointer;
+            transition: 0.5s;
+            border: none;
+            border: 2px solid rgb(14, 43, 141);
+
+        }
+
+        #a button:hover {
+            background-color: rgba(255, 255, 255, 0.541);
+            color: black;
+            transform: translate(420px);
+        }
+
+        #a button::after {
+            content: "→";
+            position: relative;
+            /* right: -10px; */
+            opacity: 0;
+            transition: right 0.5s ease, opacity 0.5s ease;
+        }
+
+        #a button:hover::after {
+            right: 1px;
+            opacity: 1;
+
+        }
+    </style>
+</head>
+
+<body>
+    <section id="a">
+        <form onsubmit="f1()">
+            <h1>Login Page With Some Amimation</h1>
+
+            <input type="text" name="" id="name" placeholder="Username">
+
+            <input type="password" name="" id="pass" placeholder="Password">
+
+            <button>Submit</button>
+        </form>
+    </section>
+
+</body>
+<script>
+
+    function f1() {
+        event.preventDefault(); // form submit hone se rokne ke liye
+        var a = document.getElementById('name').value;
+        var b = document.getElementById('pass').value;
+
+        if (a === "Satyam" && b === "123") {
+            alert("Successful login ✅");
+        } else {
+            alert("Invalid username or password ❌");
+        }
+    }
+</script>
+
+</html>

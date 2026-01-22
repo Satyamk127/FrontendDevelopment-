@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JS ex</title>
+        <style>
+            input{
+                transition: 1s;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 id='h1'>Welcome to my website</h1>
+        <form action=''>
+            <label>First Name:</label>
+            <input type='text' name='fname'/>
+            <label>Last Name:</label>
+            <input type='text' name='lname'/>
+            <button>GO</button>
+        </form>
+    </body>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js'></script>
+    <script>
+        $("input").focus(function(){
+            $(this).css( {"background-color":"yellow","height":"50px"} );
+        });
+        $("input").blur(function(){
+            $(this).css( {"background-color":"green","height":"20px"} );
+        });
+    </script>
+</html>

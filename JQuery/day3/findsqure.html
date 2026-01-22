@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css"
+        integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>find the Squre Number</title>
+</head>
+
+<body>
+    <header class="align-items-center ">
+        <h1>Find the Squer Number</h1>
+        <hr>
+        <input id="num" type="number" placeholder="Enter your number">
+        <button id="btn">Find squre</button>
+        <button id="btn" onclick="f1()">find sen</button>
+        <p id="para"></p>
+    </header>
+
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"
+    integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+        $("#btn").click(()=>{
+            var a = parseFloat($("#num").val())
+            $("#para").text("Answer "+a*a);
+        })
+    </script>
+    <script>
+        function f1(){
+            var a = parseFloat(document.getElementById("num").value);
+            var n = a*a;
+            document.getElementById("para").innerHTML=n;
+        }
+    </script>
+
+</html>

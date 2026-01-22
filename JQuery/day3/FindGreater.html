@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+    <title>Simple Interest</title>
+</head>
+
+<body>
+    <header class="align-items-center ">
+        <h1>Greater Number</h1>
+        <hr>
+        <input id="num1" type="number" placeholder="Enter your principal ">
+        <input id="num2" type="number" placeholder="Enter your Rate ">
+        <input id="num3" type="number" placeholder="Enter your Time">
+        <br> <br>
+        <button id="btn">Find Greater Number</button>
+        
+        <p id="para"></p>
+    </header>
+
+</body>
+
+   <script>
+    $("#btn").click(()=>{
+        var a = parseFloat($("#num1").val());
+        var b = parseFloat($("#num2").val());
+        var c = parseFloat($("#num3").val());
+        if(a>b && a>c){
+            $("#para").text("Greter number is: "+a);
+
+        }
+        else if(b>c && b>a){
+            $("#para").text("Greter number is: "+b);
+
+        }
+        else {
+            $("#para").text("Greter number is: "+c);
+
+        }
+
+    })
+   </script>
+
+</html>

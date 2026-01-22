@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JS ex</title>
+</head>
+
+<body>
+
+    <!-- 1. onkeydown
+
+    Jab koi key dabayi jaati hai (press karte hi), turant ye event fire hota hai. -->
+<!-- 
+    🔹 2. onkeyup
+
+    Jab key chhodi jaati hai (release hoti hai), tab ye event fire hota hai.
+
+    Matlab tab trigger hoga jab aap key ko dabane ke baad chhod doge.
+    <h1>Key Event example:</h1> -->
+    <input type="text" onkeydown="f1()" onkeyup="f2()" />
+    <input type="text" />
+    <p id="para"></p>
+</body>
+<script>
+    function f1() {
+        var x = document.getElementById("para");
+        x.innerHTML = "hi incapp";
+    }
+    function f2() {
+        var x = document.getElementById("para");
+        x.innerHTML = "bye incapp";
+    }
+</script>
+
+</html>

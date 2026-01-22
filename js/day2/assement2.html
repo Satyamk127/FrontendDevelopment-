@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Squre App</title>
+    <style>
+        body{
+            margin: 0px;
+            text-align: center;
+        }
+        button{
+            border-radius: 7px;
+            padding: 3px 15px;
+        }
+       
+    </style>
+</head>
+<body>
+    <h1>Squre App</h1>
+    <input id="a" type="number" placeholder="Enter your number">
+    <button onclick="f1()">Find Squre</button>
+    <p id="para"></p>
+</body>
+<script>
+    function f1(){
+        var n = parseInt(document.getElementById("a").value);
+        document.getElementById("para").innerHTML=(n*n);
+    }
+</script>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Assignment 3 CSS</title>
+        <style>
+          body{
+            margin: 0;
+            background-image: url("https://images.pexels.com/photos/207529/pexels-photo-207529.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2");
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+          }  
+          section{
+            display: flex;
+            justify-content: center;
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%,-50%);
+          }
+          section>div{
+            width: 300px;
+            height: 300px;
+          }
+          #d1{
+            overflow: hidden;
+          }
+          #d1>img{
+            height: 100%;
+            border-radius: 10px 0 0 10px;
+          }
+          #d2{
+            background-color: rgba(1, 1, 53, 0.399);
+            color: white;
+            padding: 0 20px;
+            border-radius: 0 10px 10px 0;
+          }
+          #d2 input{
+            display: block;
+            background-color: transparent;
+            border: none;
+            border-bottom: 1px solid white;
+            width: 100%;
+            margin: 12px 0;
+            padding: 5px;
+            color: white;
+          }
+          #d2 input::placeholder{
+            color: white;
+          }
+          button{
+            background-color: rgb(3, 117, 210);
+            color: white;
+            padding: 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+          }
+          button:hover{
+            background-color: rgb(4, 67, 118);
+          }
+          a{
+            color: white;
+            margin-left: 30px;
+          }
+        </style>
+    </head>
+    <body>
+        <section>
+            <div id="d1">
+              <img src="https://images.pexels.com/photos/414551/pexels-photo-414551.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="">
+            </div>
+            <div id="d2">
+                <h2>Create Account</h2>
+                <form>
+                    <input type="text" pattern="[a-zA-Z ]+" maxlength="50" placeholder="Full Name" required/>
+                    <input type="email" placeholder="Email Address" required/>
+                    <input type="tel" pattern="[0-9]+" maxlength="10" minlength="10" placeholder="Phone" required/>
+                    <input type="password" maxlength="20" minlength="6" placeholder="Password" required/>
+                    <input type="password" maxlength="20" minlength="6" placeholder="Confirm Password" required/>
+                    <button>SignUp Now</button>
+                    <a href="">I have an account</a>
+                </form>
+            </div>
+        </section>
+    </body>
+</html>

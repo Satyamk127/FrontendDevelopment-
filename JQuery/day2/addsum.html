@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <title>JQ Ex</title>
+        </head>
+    <body>
+        <h1>Welcome to my Page.</h1>
+        <hr/>
+        <input type="number" id="num1" placeholder="Enter a number"/>
+        <br/><br/>
+        <input type="number" id="num2" placeholder="Enter a number"/>
+        <br/><br/>
+        <button id="b1">Add</button>
+        <button id="b2">Sub</button>
+        <p id='para'></p>
+    </body>
+    
+    <script>
+        $("#b1").click(()=>{
+            var n1=parseFloat($("#num1").val());
+            var n2=parseFloat($("#num2").val());
+            var n=n1+n2;
+            $("#para").text("Answer: "+n);
+        });
+        $("#b2").click(()=>{
+            var n1=parseFloat($("#num1").val());
+            var n2=parseFloat($("#num2").val());
+            var n=n1-n2;
+            $("#para").text("Answer: "+n);
+        });
+    </script>
+    
+</html>

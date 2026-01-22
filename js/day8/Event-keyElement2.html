@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JS ex</title>
+    </head>
+    <body>
+        <h1>Key Event example:</h1>
+        <!--  jab ham kujhe bhi likhate hai to usi samye uh paragraph me likha ta  hai  -->
+        <input id="xyz" type="text" onkeyup="f1()" />
+        <p id="para"></p>
+    </body>
+    <script>
+        function f1(){
+            var v=document.getElementById("xyz").value;
+            var p=document.getElementById("para");
+            
+            p.innerHTML=v.split("").reverse().join("");
+        }
+    </script>
+</html>

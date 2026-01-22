@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Page</title>
+    <style>
+        body{
+            margin: 0px;;
+        }
+        img {
+            height: 200px;
+            /* filter: grayscale(100%);  */
+        }
+
+        img:hover {
+            filter: grayscale(100%);
+            filter: blur(1px);
+            filter: brightness(1.5);
+            filter: contrast(100%);
+            /* filter: drop-shadow(16px 20px 20px  blue); */
+           
+            filter: hue-rotate(300deg);  
+            filter: invert(100%);  
+            filter: opacity(25%); 
+            filter: saturate(30%); 
+            filter: sepia(100%);
+            
+            filter: grayscale(100%) blur(5px) drop-shadow(16px 16px 20px blue); 
+        }
+
+        section {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            background-color: antiquewhite;
+            padding: 20px;
+        }
+
+        section>div {
+            background-color: rgb(197, 197, 197);
+            border-radius: 10px;
+            padding: 20px;
+            filter: blur(10px);
+        }
+
+        section>div:hover {
+            filter: blur(0px);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Welcome to my Page.</h1>
+    <hr />
+    <img src="./r4.jpg" alt="">
+    <hr>
+    <section>
+        <div>
+            <p>Hello</p>
+        </div>
+        <div>
+            <p>Hi</p>
+        </div>
+        <div>
+            <p>Ok</p>
+        </div>
+    </section>
+</body>
+
+</html>

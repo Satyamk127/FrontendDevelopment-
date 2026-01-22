@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+    <title>Simple Interest</title>
+</head>
+
+<body>
+    <header class="align-items-center ">
+        <h1>Simple Interest</h1>
+        <hr>
+        <input id="num1" type="number" placeholder="Enter your principal ">
+        <input id="num2" type="number" placeholder="Enter your Rate ">
+        <input id="num3" type="number" placeholder="Enter your Time">
+        <button id="btn">Find Simple interest</button>
+        
+        <p id="para"></p>
+    </header>
+
+</body>
+
+   <script>
+     $("#btn").click(()=>{
+        var p = parseFloat($("#num1").val());
+        var r = parseFloat($("#num2").val());
+        var t = parseFloat($("#num3").val());
+        var SI = (p*r*t)/100;
+        $("#para").text("Simple Interest "+SI);
+
+     })
+   </script>
+
+</html>

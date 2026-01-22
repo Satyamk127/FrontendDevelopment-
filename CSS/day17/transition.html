@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Page</title>
+    <style>
+        body {
+            text-align: center;
+            margin: 0px;
+        }
+
+        img {
+            height: 200px;
+            /* transition: 1s; */
+            /* transition: height 4s, filter 2s; */
+            /* transition: height 2s; */
+
+            /* transition-property: height; */
+            /* transition-duration: 4s; */
+            /* transition-delay: 3s; */
+            /* transition-timing-function: ease; */
+
+            /* Shorthand  */
+            /* sequence -> property duration delay timing-function ->sequence do matter */
+            /* transition: height 2s 5s ease; */
+        }
+
+        img:hover {
+            height: 400px;
+            /* filter: grayscale(100%); */
+        }
+
+        h1 {
+            transition: 2s;
+        }
+
+        h1:hover {
+            color: red;
+            font-size: 50px;
+            /* transition: 2s; */
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Welcome to my Page.</h1>
+    <hr />
+    <img src="./s.png" alt="">
+</body>
+
+</html>

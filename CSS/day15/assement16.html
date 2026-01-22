@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Assignment 16</title>
+    <style>
+        body {
+            margin: 0;
+            /* font-family:  sans-serif; */
+        }
+
+        header {
+            background-image: linear-gradient(rgba(42, 3, 79, 0.323), rgba(42, 3, 79, 0.323)), url(../day13/ame_.jpg);
+            background-size: cover;
+            background-position: top;
+            padding: 80px;
+            text-align: center;
+        }
+
+        .contener-1 {
+            width: 400px;
+            color: white;
+
+        }
+
+        .contener-1>hr {
+            margin-top: -4px;
+            margin-left: 129px;
+            margin-right: 129px;
+            border: none;
+            border: 2px solid aqua;
+        }
+
+        .contener-1>a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: capitalize;
+
+        }
+
+        #sec-1 {
+            display: flex;
+
+
+            justify-content: space-between;
+
+        }
+
+        #sec-1>.content {
+            margin: 20px 50px;
+            width: 300px;
+            background-color: rgb(214, 219, 219);
+            padding: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+
+
+        }
+
+        #sec-1>.content>img {
+            height: 30px;
+        }
+
+        
+
+        #sec-2 {
+           
+            display: flex;
+            margin: 10px 50px;
+            justify-content: center;
+            text-align: left;
+        }
+
+        #sec-2 > .content-2{
+            width: 500px;
+            height: 500px;
+            margin-left: -110px;
+            
+            
+
+        }
+
+        #sec-2 > .content-2 img {
+            height: 100%;
+            
+        }
+        #sec-2 > .content-2 >h3{
+            text-decoration: underline;
+        }
+        .bootem{
+            padding-top: 70px;
+        }
+
+        footer{
+            display: flex;
+            justify-content: space-between;
+            padding: 30px 120px;
+            background-color: rgb(248, 248, 241);
+
+        }
+        footer span{
+            font-size: 40px;
+            font-weight: bold;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- (header>div>h1+h3+p+a+hr)+(section>div*3>img+h5+p+a)+(section>(div>img)+(div>(h3+p)*3))+(footer>div*4>span+p) -->
+    <header>
+        <div class="contener-1">
+            <h1>Lorem, ipsum dolor.</h1>
+            <h3>Lorem, ipsum dolor.</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae omnis, laboriosam quia qui voluptate error
+                nisi. Obcaecati labore, rerum officiis deleniti est repellendus fugiat sunt.</p>
+            <a href="">Lorem, ipsum dolor.</a>
+            <hr>
+        </div>
+    </header>
+    <section id="sec-1">
+        <div class="content">
+            <img src="./bulbpng.png" alt="">
+            <h5>Lorem, ipsum dolor.</h5>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Accusamus necessitatibus error nesciunt illum
+                voluptas alias nulla commodi repellat, a impedit ratione fuga, illo excepturi repellendus dolorem est!
+                Eaque, minima id!</p>
+            <a href="">More &#8594; </a>
+        </div>
+        <div class="content">
+            <img src="./electricity.png" alt="">
+            <h5>Lorem, ipsum dolor.</h5>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium obcaecati quisquam quidem eum iure.
+                Molestiae doloribus id ipsa dolorum rem!</p>
+            <a href="">More &#8594; </a>
+        </div>
+        <div class="content">
+            <img src="./wifi_.png" alt="">
+            <h5>Lorem, ipsum dolor.</h5>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis, dicta esse asperiores rem quod quas ut
+                pariatur sit tempora provident itaque hic labore, autem vitae nisi vel! Assumenda, ipsa eveniet!</p>
+            <a href="">More &#8594; </a>
+        </div>
+    </section>
+    <section id="sec-2">
+        <div class="content-2">
+            <img src="./bulb.jpg" alt="">
+        </div>
+        <div class="content-2 bootem">
+            <h3>Lorem ipsum dolor sit amet?</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore officia non sed itaque dolor quaerat
+                placeat animi consequatur atque fugiat. Totam alias id nobis quam?</p>
+            <h3>Lorem ipsum dolor sit amet consectetur?</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis aliquam tempore ex quibusdam? Est,
+                delectus.</p>
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing?</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugiat, aliquid aut nemo quibusdam modi est
+                praesentium odit vitae earum nulla?</p>
+        </div>
+    </section>
+    <footer>
+        <div>
+            <span>345</span>
+            <p>Lorem, ipsum.</p>
+        </div>
+        <div>
+            <span>934</span>
+            <p>Lorem, ipsum.</p>
+        </div>
+        <div>
+            <span>20+</span>
+            <p>Lorem, ipsum.</p>
+        </div>
+        <div>
+            <span>16</span>
+            <p>Lorem, ipsum.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

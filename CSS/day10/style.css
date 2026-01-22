@@ -1,0 +1,16 @@
+  h1{
+            color: red; 
+            /* external css */
+            /* property name property value */
+            /* not a case sensitive */
+        }
+        p{
+            background-color: yellow;
+        }
+        h2{
+            background-color: aqua;
+        }
+        a{
+            color: white; 
+            background-color: green;
+        }

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assement 17</title>
+    <style>
+        body {
+            margin: 0;
+        }
+
+        header {
+            background-color: rgb(239, 228, 228);
+            padding-bottom: 10px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav {
+            height: 60px;
+
+        }
+
+        .left {
+            float: left;
+        }
+
+        .right {
+            float: right;
+        }
+
+        header nav>#sec-1 img {
+            width: 120px;
+
+        }
+
+
+        #sec-2 a {
+            display: inline-block;
+            text-decoration: none;
+            color: rgb(37, 36, 36);
+            margin: 10px;
+            padding: 5px 10px;
+
+        }
+
+        header nav {
+            padding: 10px;
+            height: 40px;
+            padding-bottom: 10px;
+        }
+
+        header #sec-2>a:hover {
+            background-color: brown;
+            color: white;
+            border-radius: 5px;
+        }
+
+        #content-1 {
+            background-image: url("https://cdn.pixabay.com/photo/2015/02/16/08/02/maple-leaf-638022_1280.jpg");
+            background-size: cover;
+            background-position: center;
+            padding: 150px 50px;
+            text-align: center;
+
+        }
+
+        #content-1>h1,
+        p {
+            color: rgb(239, 235, 235);
+        }
+
+        #content-1>button {
+            color: black;
+            padding: 8px 15px;
+            border-radius: 5px;
+            touch-action: auto;
+        }
+
+        #content-2 {
+            background-image: url("https://cdn.pixabay.com/photo/2017/05/11/11/15/workplace-2303851_1280.jpg");
+            background-size: cover;
+            background-position: center;
+            padding: 180px;
+            text-align: center;
+        }
+
+        #content-2 .spam {
+            color: aliceblue;
+            font-size: 40px;
+        }
+
+        #sec-3 {
+            display: flex;
+            text-align: center;
+        }
+
+        #sec-3 div {
+            margin: 80px 380px;
+        }
+
+        #sec-3 div h2 {
+            font-size: 40px;
+        }
+
+        #sec-3 div p {
+            color: rgb(94, 93, 93);
+        }
+
+        #sp {
+            color: darkblue;
+        }
+
+        #sec-3 div button {
+            margin-top: 20px;
+            padding: 8px 15px;
+            color: white;
+            background-color: darkblue;
+            border-radius: 5px;
+        }
+
+        #content-4 {
+            text-align: center;
+            padding: 90px 0px;
+
+        }
+
+        #content-4 .cen>div {
+            width: 450px;
+            border: 2px solid rebeccapurple;
+
+        }
+
+        #content-4>div {
+            width: 400px;
+            display: inline-block;
+            vertical-align: top;
+            margin: 0px 40px;
+
+        }
+
+        #content-4 .cen div p {
+            color: rgb(36, 33, 33);
+            padding: 1px 8px;
+        }
+
+        #content-4 .cen p {
+            color: #5c5959;
+        }
+
+        #content-4 button {
+            padding: 8px 15px;
+            text-transform: uppercase;
+            background-color: darkblue;
+            color: white;
+            border-radius: 5px;
+        }
+
+        #content-3 {
+            padding: 50px;
+            background-color: antiquewhite;
+            display: flex;
+            justify-content: space-between;
+            text-align: center;
+        }
+
+        #content-3 div {
+            margin-left: 100px;
+            margin-right: 100px;
+        }
+
+        #content-3 div button {
+            margin-top: 20px;
+        }
+
+        #content-3 div button {
+            padding: 10px 20px;
+            background-color: darkblue;
+            border-radius: 5px;
+            color: white;
+        }
+
+        footer {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div id="sec-1">
+                <img class="left" src="./tem.jpg" alt="">
+            </div>
+
+
+            <div id="sec-2">
+                <a class="right" href="#">ABOUT</a>
+                <a class="right" href="#">PORTFOLID</a>
+                <a class="right" href="#">SERVICES</a>
+                <a class="right" href="#">BLOG</a>
+                <a class="right" href="#">GET STARTED</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <section id="content-1">
+        <h1>Classic . Timeless Chie</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, cumque.</p>
+        <button>GET STARTED</button>
+    </section>
+
+    <section id="sec-3">
+        <div>
+            <h2>Our Mission</h2>
+            <p>
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptate similique quidem incidunt in
+                consequuntur explicabo nulla pariatur quasi quam tempora numquam <span id="sp">voluptas odio consequatur
+                    eaque
+                    repellendus suscipit labore, </span>
+            </p>
+            <button>SEE THE PORTFOLIO</button>
+        </div>
+    </section>
+
+    <section id="content-2">
+        <samp class="spam">Happy clinets</samp>
+    </section>
+
+    <section id="content-4">
+        <div class="cen">
+            <div>
+                <p><q>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quibusdam doloremque ex dicta
+                        necessitatibus
+                        corrupti placeat asperiores nesciunt reiciendis est perferendis nisi, reprehenderit eos expedita
+                        natus
+                        aspernatur, dolores provident sunt incidunt maiores. Atque architecto ratione explicabo porro
+                        provident
+                        accusamus aperiam ipsum minima officia laborum dolorem, exercitationem a eligendi veniam
+                        officiis
+                        asperiores</q>.</p>
+            </div>
+            <p>Lorem ipsum dolor sit amet.</p>
+        </div>
+        <div class="cen">
+            <div>
+                <p><q>Id ea officia accusamus odio aspernatur doloribus impedit quis quae sed. Praesentium, ut laborum
+                        cum
+                        itaque omnis voluptas fugit temporibus ullam sint facere, corrupti voluptatem consequatur sequi
+                        ab est
+                        reiciendis error iusto harum autem totam? Harum tenetur</q> </p>
+            </div>
+            <p>Lorem ipsum dolor sit.</p>
+        </div>
+        <br><br>
+
+        <button>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab, iure.</button>
+    </section>
+    <section id="content-3">
+        <div>
+            <h1>Lorem ipsum dolor sit amet.</h1>
+        </div>
+        <div>
+
+            <button>Lorem ipsum dolor sit.</button>
+        </div>
+    </section>
+    <footer>
+        <div>
+            <img src="" alt="">]
+            <input type="text" name="" id="" placeholder="Search">
+        </div>
+
+        <div class="footer-section">
+            <h3>GET SOCIAL:</h3>
+            <div class="footer-social">
+                <a href="#"></a>
+                <a href="#"></a>
+                <a href="#"></a>
+            </div>
+
+
+            <div class="map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57788.28843327589!2d82.51027881338088!3d25.143532302654908!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398fc1ca0ad8cfb5%3A0xd0218588b2986e11!2sMirzapur%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1757498570405!5m2!1sen!2sin"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            </div>
+
+
+            <div class=" footer-links">
+                <a href="#">ABOUT</a>
+                <a href="#">PORTFOLIO</a>
+                <a href="#">SERVICES</a>
+                <a href="#">BLOG</a>
+                <a href="#">GET STARTED</a>
+            </div>
+
+
+            <div class=" footer-contact">
+                <h3>CONTACT:</h3>
+                <p>9264929875
+                    <a href="satyamkumarkeshari358@gmail.com">Email</a>
+                </p>
+            </div>
+        </div>
+        <hr>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Rem magni eaque repellendus.</p>
+    </footer>
+</body>
+
+</html>

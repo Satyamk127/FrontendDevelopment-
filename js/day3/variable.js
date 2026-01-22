@@ -1,0 +1,10 @@
+var a = 10;
+var b = 20;
+var c = a+b;
+console.log(c);
+var n = "Satyam keshari";
+var age =20;
+var isStudent=true;
+var height=5.9;
+console.log(n, age, isStudent, height);
+console.table({n,age,isStudent,height});

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        body{
+            background-color: rgb(46, 46, 103);
+            margin: 0;
+        }
+        div{
+            background-color: rgb(27, 27, 55);
+            padding: 30px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+            border-radius: 10px;
+            box-shadow: 0px 0px 30px 10px rgba(110, 115, 212, 0.525);
+        }
+        h2{
+            color: white;
+            background-color: rgb(2, 165, 219);
+            text-align: center;
+            padding: 5px;
+            border-radius: 5px;
+        }
+        button{
+            border: none;
+            border-radius: 10px;
+            padding: 10px;
+            background-color: rgb(60, 60, 118);
+            color: white;
+            transition: .5s;
+        }
+        input{
+            background-color: transparent;
+            border: none;
+            border-bottom: 1px solid rgb(70, 68, 68);
+            padding: 10px;
+            color: white;
+            display: block;
+            width: 90%;
+            margin-bottom: 20px;
+        }
+        input::placeholder{
+            color: rgb(190, 209, 226);
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h2>Login Page</h2>
+        <form id="form">
+            <input type="text" id="u" placeholder="Username" required>
+            <input onkeyup="f3()" type="password" id="p" placeholder="Password" required>
+            <button id="b" onclick="f1()" onmouseover="f2()">Submit</button>
+        </form>
+    </div>
+</body>
+<script>
+    var u=document.getElementById("u");
+    var p=document.getElementById("p");
+    var b=document.getElementById("b");
+    var x=0;
+    function f1(){
+        alert("Login Success!")
+    }
+    function f2(){
+        var user=u.value;
+        var pass=p.value;
+        if(user!='rahul' || pass!='incapp'){
+            if(x==0){
+                x=120;
+                // x=parseInt(Math.random()*300)
+            }else{
+                x=0;
+            }
+           b.style.transform="translateX("+x+"px)"
+        }
+    }
+    function f3(){
+        x=0;
+        b.style.transform="translateX("+x+"px)"
+    }
+</script>
+</html>

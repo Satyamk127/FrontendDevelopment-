@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+<body>
+    <h1>Welcome to my website</h1>
+    <hr>
+    <form action="">
+        <label for="name">Name : </label>
+        <input type="text" placeholder="Enter your name" value="Satyam keshari" readonly required maxlength="10" minlength="2" pattern="[a-zA-Z ]+" />
+        <br><br>
+        <label for="email">Email : </label>
+        <input type="email" placeholder="Enter your email" required maxlength="50"  />
+        <br><br>
+        <label for="phone">phone : </label>
+        <input type="tel" placeholder="Enter your phome" required maxlength="10" minlength="10" pattern="[o-9]+" />
+        <br><br>
+        <label for="age">age : </label>
+        <input type="number" placeholder="Enter your age" required maxlength="10" max="120" min="1" />
+        <br><br>
+        <label for="password">password : </label>
+        <input type="password" placeholder="Enter your password" required maxlength="6" max=" 20"  min="1" />
+        <br><br>
+        <label for="address">address</label>
+        <textarea name="" rows="4" maxlength="100" required id=""></textarea>
+        <br><br>
+        <button type="button">Submite</button>
+  
+        <button type="reset">reset</button>
+    </form>
+</body>
+</html>

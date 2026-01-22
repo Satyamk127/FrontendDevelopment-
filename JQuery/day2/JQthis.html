@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JS ex</title>
+    </head>
+    <body>
+        <h1>Welcome to my website</h1>
+        <p>Hello world.</p>
+        <p>hi incapp</p>
+        <h2>Welcome to my website</h2>
+        <p>Ok INCAPP</p>
+    </body>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $("p,h1").click(function(){
+            $(this).hide();
+        });
+        $("h2").click(function(){
+            $("p,h1").show();
+        });
+    </script>
+</html>

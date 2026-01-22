@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        section>div {
+            height: 250px;
+            width: 250px;
+
+        }
+
+        section>div>img {
+            width: 100%;
+        }
+
+        div>img {
+            width: 250px;
+        }
+
+        section {
+            display: flex;
+            justify-content: center;
+            gap: 150px;
+        }
+        #d4{
+			padding: 20px;
+			background-color:lightseagreen;
+            
+			
+			
+			position:relative;
+		}
+    </style>
+
+</head>
+
+<body>
+    <section id="flex">
+        <div>
+            <img id="d1"
+                src="https://images.pexels.com/photos/416682/pexels-photo-416682.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+                alt="">
+
+            <button id="b1">Fade</button>
+
+        </div>
+        <div>
+            <img id="d2"
+                src="https://images.pexels.com/photos/90368/pexels-photo-90368.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+                alt="">
+            <button id="b2">Remove</button>
+        </div>
+        <div>
+            <img id="d3"
+                src="https://images.pexels.com/photos/190974/pexels-photo-190974.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+                alt="">
+
+
+            <button id="b3">slide</button>
+        </div>
+
+    </section>
+    <div id="d4">
+        <img src="https://images.pexels.com/photos/2422255/pexels-photo-2422255.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+            alt="">
+        <br>
+        <button id="b4">Animate</button>
+    </div>
+</body>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js'></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-color/2.1.2/jquery.color.min.js"></script>
+
+<script>
+    $("#b1").click(() => {
+        $("#d1").hide(2000);
+    })
+    $("#b2").click(() => {
+        $("#d2").remove();
+    })
+
+    $("#b3").click(() => {
+        $("#d3").attr("src", "https://images.pexels.com/photos/916472/pexels-photo-916472.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2");
+    });
+    $("#b4").click(() => {
+        $("#d4").animate({
+            left: '1260px',
+
+        },2000)
+    });
+
+</script>
+
+</html>

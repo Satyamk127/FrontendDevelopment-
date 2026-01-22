@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Interest</title>
+    <style>
+        body {
+            margin: 0px;
+            text-align: center;
+        }
+        section{
+            width: 800px;
+            height: 300px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50% , -50%);
+            border: 2px solid black;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <div>
+            <h1>Simple Interest</h1>
+            <hr>
+            <br><br>
+            <input id="a" type="text" placeholder="Enter Principal">
+            <input id="b" type="text" placeholder="Enter a Rate">
+            <input id="c" type="text" placeholder="Enter a Time">
+            <button onclick="f1()">Find SI</button>
+            <p id="para"></p>
+        </div>
+    </section>
+
+    <!-- SI = P × R × T / 100 -->
+
+</body>
+<script>
+    function f1() {
+        var p = parseFloat(document.getElementById('a').value);
+        var r = parseFloat(document.getElementById('b').value);
+        var t = parseFloat(document.getElementById('c').value);
+        var SI = (p * r * t) / 100;
+        document.getElementById('para').innerHTML = "SI is = " + (SI);
+    }
+
+</script>
+
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JS ex</title>
+    </head>
+    <body>
+        <h1>Arrow EXAMPLE</h1>
+        <button onclick="f1()">Button 1</button>
+        <button onclick="f2()">Button 2</button>
+        <button onclick="f3('Rahul')">Button 3</button>
+        <p id='para'></p>
+    </body>
+    <script>
+        //with function
+        function f1(){
+            var p=document.getElementById("para");
+            p.innerHTML="Hi India!";
+        }
+        
+        //with arrow function
+        const f2=()=>{
+            var p=document.getElementById("para");
+            p.innerHTML="HELLO Incapp! ";
+        }
+        //with arrow function
+        const f3=(n)=>{
+            var p=document.getElementById("para");
+            p.innerHTML="HELLO "+n+"!";
+        }
+    </script>
+</html>
